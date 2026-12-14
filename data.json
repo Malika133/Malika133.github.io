@@ -1,12 +1,1 @@
-{
-  "profile": {
-    "name": "Malika Chhibber",
-    "tagline": "Software engineer. CMU Master of Software Engineering, formerly on Azure VMware Solution Storage at Microsoft, with wearable sleep-monitoring research from the MIT Media Lab.",
-    "github": "Malika133",
-    "leetcode": "malikachhibber333",
-    "linkedin": "https://www.linkedin.com/in/malika13/",
-    "email": "mchhibbe@andrew.cmu.edu",
-    "resume": "https://drive.google.com/file/d/12koaSSSmjH-WYNXjoppd9yY_iAKQ-GqF/view?usp=share_link"
-  },
-  "notes": []
-}
+pbpaste > data.json && git commit -am "New entries" && git push
