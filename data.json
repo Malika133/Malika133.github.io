@@ -1,1 +1,23 @@
-pbpaste > data.json && git commit -am "New entries" && git push
+{
+  "profile": {
+    "name": "Malika Chhibber",
+    "tagline": "Software engineer. CMU Master of Software Engineering, formerly on Azure VMware Solution Storage at Microsoft, with wearable sleep-monitoring research from the MIT Media Lab.",
+    "github": "Malika133",
+    "leetcode": "malikachhibber333",
+    "linkedin": "https://www.linkedin.com/in/malika13/",
+    "email": "mchhibbe@andrew.cmu.edu",
+    "resume": "https://drive.google.com/file/d/12koaSSSmjH-WYNXjoppd9yY_iAKQ-GqF/view?usp=share_link"
+  },
+  "notes": [
+    {
+      "id": "mxn1rk5rlfvbu7",
+      "title": "What are AI Agents and how are they developed ?",
+      "body": "AI agents refers to software system which are responsible for performing autonomous tasks.\n\nAt the core of all AI agents are LLMs. AI agents use technology called tool calling on the backend to get up to date information and perform complex tasks and workflows.\n\nBecause of tool calling, AI agents can eventually learn from user previous interactions and improve over time.\n\nAI agents can be developed using two different approaches. One approach is to build AI agents ground up which gives them full control over its architecture, use case and functionality. This requires significant expertise in AI and ML.\n\nThe other approach is to use AI agent frameworks.\n\n Implementing AI agents typically consists of these series of steps:\n\n- Goal setting and scoping\n- Design\n- Framework, model and tool selection\n- Build\n- Training\n- Evaluation\n- Deployment and monitoring",
+      "tags": [],
+      "kind": "note",
+      "created": 1797239114703,
+      "updated": 1797239114703,
+      "day": "2026-12-14"
+    }
+  ]
+}
