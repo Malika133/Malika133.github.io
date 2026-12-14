@@ -4,7 +4,6 @@ My personal website: resume, a daily learning log, and a scratchpad of short not
 
 **Live site: [malika133.github.io](https://malika133.github.io)**
 
-![Preview of the site](assets/preview.png)
 
 ## What's on it
 
