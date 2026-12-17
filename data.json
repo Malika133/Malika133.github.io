@@ -11,12 +11,12 @@
   "notes": [
     {
       "id": "mxroub9abqgy7s",
-      "title": "",
-      "body": "**LLM Powered Autonomous Agents**\n\nIn a LLM powered autonomous agent system, LLM function is the brain but it is also supported by multiple other components:\n\n- Planning\n> Decomposition - For this agent is instructed to think step by step to to decompose hard task into smaller steps. This is known as chain of thoughts.\n\n> Self Reflection - Self reflection is another vital aspect that allows autonomous agents to improve by refining past actions and correcting their mistakes.\n\n- Memory\n\n> Short Term Memory - This stores information that we are aware of and are also required to carry out complex tasks. Short memory has capacity of 7 items and lasts 20-30 seconds.\n\n> Long Term Memory - Long term memory can store information for long time , ranging from days to decades, with unlimited storage capacity.\n\n- Sensory Memory \n\n> This is earliest stage of memory with ability to retain impressions of sensory information after original stimuli have ended. Subcategories include iconic memory (visual), echoic memory (auditory), and haptic memory (touch).",
+      "title": "LLM Powered Autonomous Agents",
+      "body": "In an LLM powered autonomous agent system, the LLM functions as the brain, but it is also supported by multiple other components:\n\n- Planning\n> Decomposition - For this, the agent is instructed to think step by step to decompose a hard task into smaller steps. This is known as chain of thought.\n\n> Self Reflection - Self reflection is another vital aspect that allows autonomous agents to improve by refining past actions and correcting their mistakes.\n\n- Memory\n\n> Sensory Memory - This is the earliest stage of memory, with the ability to retain impressions of sensory information after the original stimuli have ended. Subcategories include iconic memory (visual), echoic memory (auditory), and haptic memory (touch). In agents, this maps to the embeddings created from raw inputs like text or images.\n\n> Short Term Memory - This stores information that we are aware of and need to carry out complex tasks. In humans, it holds about 7 items and lasts 20-30 seconds. In agents, this maps to the context window: everything the model can see in the current conversation.\n\n> Long Term Memory - Long term memory can store information for a long time, ranging from days to decades, with unlimited storage capacity. In agents, this maps to an external vector database that the agent searches and pulls from when needed.\n\n- Tool Use\n\n> Agents call external tools and APIs, such as web search, calculators or code execution, to get information and take actions beyond what the model knows on its own.",
       "tags": [],
       "kind": "note",
       "created": 1797519739006,
-      "updated": 1797519739006,
+      "updated": 1797520200000,
       "day": "2026-12-17"
     },
     {
