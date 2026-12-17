@@ -10,6 +10,16 @@
   },
   "notes": [
     {
+      "id": "mxroub9abqgy7s",
+      "title": "",
+      "body": "**LLM Powered Autonomous Agents**\n\nIn a LLM powered autonomous agent system, LLM function is the brain but it is also supported by multiple other components:\n\n- Planning\n> Decomposition - For this agent is instructed to think step by step to to decompose hard task into smaller steps. This is known as chain of thoughts.\n\n> Self Reflection - Self reflection is another vital aspect that allows autonomous agents to improve by refining past actions and correcting their mistakes.\n\n- Memory\n\n> Short Term Memory - This stores information that we are aware of and are also required to carry out complex tasks. Short memory has capacity of 7 items and lasts 20-30 seconds.\n\n> Long Term Memory - Long term memory can store information for long time , ranging from days to decades, with unlimited storage capacity.\n\n- Sensory Memory \n\n> This is earliest stage of memory with ability to retain impressions of sensory information after original stimuli have ended. Subcategories include iconic memory (visual), echoic memory (auditory), and haptic memory (touch).",
+      "tags": [],
+      "kind": "note",
+      "created": 1797519739006,
+      "updated": 1797519739006,
+      "day": "2026-12-17"
+    },
+    {
       "id": "mxpr59kkvbb7a9",
       "title": "What are AI Agents Protocols ?",
       "body": "AI agents protocols are simply rules used by AI agents to communicate with each other as well as with other systems.\nAdvantage of protocols include better interoperability, reduce complexity and ease of integration.\n\nDifferent type of AI agents protocols include \n\n**Agent2Agent (A2A)** Protocol is an open standard to support communication between different agents.\n\n*Steps*\n- An orchestrator agent creates task and delegate it to a specialised agent\n- The protocol tracks task progress\n- Results go back to orchestrator \n\n **Model context protocol** \nMCP acts as interface for AI agents to communicate with APIs, databases, files, web searches and other sources.\n\nMCP uses JSON-RPC 2.0 messages to establish communication \n\n1. MCP Hosts: Applications that initiate connections\n2. MCP Client:  Connections between different hosts.\n3. MCP server: Converts user requests into server actions\n\n**Agent Communication Protocol** \nACP is a protocol to delegate tasks , orchestrate workflows among agents. ACP Client sends request to ACP server thorough RESTful API over HTTP. The ACP server routes request to the appropriate specialised agent.\n\nAll the procotols operatte at different levels and in a way complement each other.\n\n1. MCP server focusses on connection agents to external sources, databases, and tools.\n2. A2A is responsible for how different agents communicate with each other.\n3. ACP focuses on orchestrating workflows and tasks between different agents.",
