@@ -10,6 +10,16 @@
   },
   "notes": [
     {
+      "id": "mxukht3onfnrpl",
+      "title": "Back of envelope estimation",
+      "body": "Having good understanding of system design and scalability is very important to design a good system.\n\n- Power of two \nA byte consists of 8 bits, 2¹⁰ = 1KB,  2²⁰ ≈ 1MB\n\n- Latency numbers\nL1 cache reference is very fast 0.5 ns, while L2 cache reference is 0.7 ns.\n\nReading from memory is 100 ns while reading across continents takes over 100 ms. \n\n```\nBy analysing these nunmber we can infer\n\n1. Memory is fast, disk is slow\n2. Avoid disk seeks if possible.\n3. Compress data before sending it over the internet \n```\n\n- Availability numbers \nAvailability refers to ability of a system to remain operational for long time.\n\nTo check availability, we use SLA (Service Level Agreement) which is a contract between customer and the service provider.\n\n`\n1. 99% availability indicate yearly downtime of 3.65 days .\n2. 99.9% availability indicates  yearly downtime of 8.77 hours .\n3. 99.99% availability indicates downtime of yearly 52.60 minutes.\n`\n\n*Credit: Based on \"System Design Interview – An Insider's Guide\" (Vol. 1) by Alex Xu.*",
+      "tags": [],
+      "kind": "note",
+      "created": 1797693835668,
+      "updated": 1797693850978,
+      "day": "2026-12-19"
+    },
+    {
       "id": "mxt79fnh46gh7n",
       "title": "Framework for System Design Interview",
       "body": "System design interviews are often very dreaded and for the right reasons. The questions can be ambiguous and requirements might seem broad.\n\nHonestly no one expects you to design a product which took years to master. The final design matters less and the goal is to simulate real world scenarios of two coworkers discussing an ambiguous problem and coming up with workable solution.\n- **Step 1: Understand problem and the Scope**\n\nIn system design interviews we should ask as many questions as needed to get understanding of the problem statement and scope of problem.\n\nExample 1 : Is it web App ? Mobile App ? or both?\n\nExample 2: Number of user using App ? \n\nExample 3: Expected Volume ?\n\n- **Step 2: Propose high-level design **\n\n> In this step, develop blueprint of the design. Discussed with interviewer as coworker.\n> Draw box diagrams for APIs, web servers, datastore, cache, CDN etc\n\nMake sure design fits all constraints.\n\n- **Step 3: Design deep dive **\nAt this step, you should have already achieved the following objectives:\n• Agreed on the overall goals and scope of the feature\n• Sketched out a high level blueprint for the design\n• Obtained feedback from your interviewer\n• Had some initial ideas about areas to focus on in deep dive based on feedback\n\nNow, we need to dive into architecture deeply, discuss components, resource utilisation and constraints.\n\n- **Step 4 Wrap Up design**\n\n1. Discuss current system bottlenecks and possible improvements.\n2. Network cases, error talk about them \n3. How scaling would work ?\n4. Any suggestion / recommendation or idea to improve the design, discuss with interviewer.",
